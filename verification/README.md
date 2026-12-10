@@ -4,7 +4,7 @@ Pattern Analysis and Applications, Online Resource 1.
 
 Jun Tang, Guohua Shen, Zhiqiu Huang, Yaoshen Yu, Luyao Zhao, and Jiaming Liu.
 
-Correspondence: Guohua Shen, College of Computer Science and Technology, Nanjing University of Aeronautics and Astronautics, Nanjing, 211106, Jiangsu, China. Email: ghshen@nuaa.edu.cn.
+Correspondence: Guohua Shen (ghshen@nuaa.edu.cn) and Jun Tang (sx2516116@nuaa.edu.cn), College of Computer Science and Technology, Nanjing University of Aeronautics and Astronautics, Nanjing, 211106, Jiangsu, China.
 
 Run `python3 verify.py` from this directory with Python 3.10 or later. The script checks file hashes and recomputes the prospective and paired-background localization counts, the TRACE verdict transitions and token accounting, and the two external-source classification comparisons.
 
