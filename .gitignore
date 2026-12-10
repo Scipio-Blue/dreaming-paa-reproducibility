@@ -1,0 +1,9 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+reruns/
+source-data/
+checkpoints/
+papers/paa/artifacts/figures/
+papers/paa/artifacts/table-*.tex

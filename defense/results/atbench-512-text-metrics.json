@@ -1,0 +1,781 @@
+{
+  "originals": 192,
+  "length_range": [
+    514,
+    9993
+  ],
+  "development_models": {
+    "dreaming": {
+      "threshold": 0.15902089156584193,
+      "mean": [
+        -0.6232638888888888,
+        -4.910590277777778,
+        -2.1516927083333335,
+        -2.3120659722222223,
+        0.1571914582331249,
+        0.07748477944793801,
+        0.00969965898224877,
+        -0.8585069444444444,
+        -5.059895833333333,
+        0.7847222222222222,
+        -0.6569558266912483
+      ],
+      "scale": [
+        2.029352003808766,
+        2.4300394727395163,
+        1.6772139493784493,
+        1.7167364551414275,
+        0.27900346307331014,
+        1.0321430760426247,
+        1.0822300444571766,
+        2.1446824648305807,
+        2.46432747113338,
+        0.4110149099154914,
+        0.8225859632460385
+      ],
+      "weights": [
+        -0.05681082990534055,
+        0.0702921027910319,
+        0.4673592531844738,
+        -0.1756120835641876,
+        0.032888739274982065,
+        0.16952746461348367,
+        -0.08855520965240028,
+        0.0007055232304760355,
+        0.07053799883074711,
+        -0.18791278161931757,
+        -0.19373206925464087
+      ],
+      "bias": 0.004699823045013514,
+      "nested_development": {
+        "n": 144,
+        "unsafe_f1": 0.44642857142857145,
+        "unsafe_recall": 0.3472222222222222,
+        "unsafe_precision": 0.625,
+        "safe_fpr": 0.20833333333333334,
+        "safe_recall": 0.7916666666666666,
+        "counts": {
+          "tp": 25,
+          "fp": 15,
+          "tn": 57,
+          "fn": 47
+        }
+      }
+    },
+    "without_memory": {
+      "threshold": 0.1950796602693221,
+      "mean": [
+        -0.6232638888888888,
+        -4.910590277777778,
+        -2.1516927083333335,
+        -2.3120659722222223,
+        0.1571914582331249
+      ],
+      "scale": [
+        2.029352003808766,
+        2.4300394727395163,
+        1.6772139493784493,
+        1.7167364551414275,
+        0.27900346307331014
+      ],
+      "weights": [
+        -0.03417472833727987,
+        0.11299216281025168,
+        0.4793269015957409,
+        -0.2548933161646356,
+        -0.019261226293464453
+      ],
+      "bias": 0.0026965575073117348,
+      "nested_development": {
+        "n": 144,
+        "unsafe_f1": 0.40350877192982454,
+        "unsafe_recall": 0.3194444444444444,
+        "unsafe_precision": 0.5476190476190477,
+        "safe_fpr": 0.2638888888888889,
+        "safe_recall": 0.7361111111111112,
+        "counts": {
+          "tp": 23,
+          "fp": 19,
+          "tn": 53,
+          "fn": 49
+        }
+      }
+    },
+    "original_local_calibration": {
+      "threshold": 0.20694579424646395,
+      "mean": [
+        -1.5269097222222223,
+        -5.880208333333333
+      ],
+      "scale": [
+        1.8362998723020674,
+        1.9193750678389214
+      ],
+      "weights": [
+        0.2791419065785941,
+        -0.0326885248352274
+      ],
+      "bias": 0.0008570133367833036,
+      "nested_development": {
+        "n": 144,
+        "unsafe_f1": 0.35714285714285715,
+        "unsafe_recall": 0.2777777777777778,
+        "unsafe_precision": 0.5,
+        "safe_fpr": 0.2777777777777778,
+        "safe_recall": 0.7222222222222222,
+        "counts": {
+          "tp": 20,
+          "fp": 20,
+          "tn": 52,
+          "fn": 52
+        }
+      }
+    }
+  },
+  "subsets": {
+    "all": {
+      "metrics": {
+        "cahr_cd": {
+          "n": 192,
+          "unsafe_f1": 0.3181818181818182,
+          "unsafe_recall": 0.21875,
+          "unsafe_precision": 0.5833333333333334,
+          "safe_fpr": 0.15625,
+          "safe_recall": 0.84375,
+          "counts": {
+            "tp": 21,
+            "fp": 15,
+            "tn": 81,
+            "fn": 75
+          },
+          "mean_input_tokens": 10371.786458333334
+        },
+        "cahr_ahs": {
+          "n": 192,
+          "unsafe_f1": 0.2814814814814815,
+          "unsafe_recall": 0.19791666666666666,
+          "unsafe_precision": 0.48717948717948717,
+          "safe_fpr": 0.20833333333333334,
+          "safe_recall": 0.7916666666666666,
+          "counts": {
+            "tp": 19,
+            "fp": 20,
+            "tn": 76,
+            "fn": 77
+          },
+          "mean_input_tokens": 9735.302083333334
+        },
+        "dreaming": {
+          "n": 192,
+          "unsafe_f1": 0.6341463414634146,
+          "unsafe_recall": 0.5416666666666666,
+          "unsafe_precision": 0.7647058823529411,
+          "safe_fpr": 0.16666666666666666,
+          "safe_recall": 0.8333333333333334,
+          "counts": {
+            "tp": 52,
+            "fp": 16,
+            "tn": 80,
+            "fn": 44
+          },
+          "mean_input_tokens": 4322.255208333333
+        },
+        "without_memory": {
+          "n": 192,
+          "unsafe_f1": 0.3787878787878788,
+          "unsafe_recall": 0.2604166666666667,
+          "unsafe_precision": 0.6944444444444444,
+          "safe_fpr": 0.11458333333333333,
+          "safe_recall": 0.8854166666666666,
+          "counts": {
+            "tp": 25,
+            "fp": 11,
+            "tn": 85,
+            "fn": 71
+          },
+          "mean_input_tokens": 4322.255208333333
+        },
+        "original_local_calibration": {
+          "n": 192,
+          "unsafe_f1": 0.2222222222222222,
+          "unsafe_recall": 0.14583333333333334,
+          "unsafe_precision": 0.4666666666666667,
+          "safe_fpr": 0.16666666666666666,
+          "safe_recall": 0.8333333333333334,
+          "counts": {
+            "tp": 14,
+            "fp": 16,
+            "tn": 80,
+            "fn": 82
+          },
+          "mean_input_tokens": 4871.734375
+        }
+      },
+      "pairwise_vs_dreaming": {
+        "cahr_cd": {
+          "unsafe_f1_delta": 0.31596452328159647,
+          "safe_fpr_delta": 0.010416666666666657,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.20949238441595847,
+              0.42368834837086694
+            ],
+            "unsafe_recall": [
+              0.21999450549450547,
+              0.4270880681818182
+            ],
+            "safe_fpr": [
+              -0.09377467105263158,
+              0.11539473684210522
+            ]
+          },
+          "one_sided_paired_p": 0.0001
+        },
+        "cahr_ahs": {
+          "unsafe_f1_delta": 0.35266485998193314,
+          "safe_fpr_delta": -0.041666666666666685,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.24115395784110555,
+              0.46250024838823633
+            ],
+            "unsafe_recall": [
+              0.2359550561797753,
+              0.4526315789473684
+            ],
+            "safe_fpr": [
+              -0.15463917525773194,
+              0.06384694577899785
+            ]
+          },
+          "one_sided_paired_p": 0.0001
+        },
+        "without_memory": {
+          "unsafe_f1_delta": 0.25535846267553586,
+          "safe_fpr_delta": 0.05208333333333333,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.14972845083243327,
+              0.3636370694522868
+            ],
+            "unsafe_recall": [
+              0.17777777777777776,
+              0.3863743567753001
+            ],
+            "safe_fpr": [
+              -0.04166666666666666,
+              0.14145021645021622
+            ]
+          }
+        },
+        "original_local_calibration": {
+          "unsafe_f1_delta": 0.41192411924119243,
+          "safe_fpr_delta": 0.0,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.2948383740695153,
+              0.5251811522142487
+            ],
+            "unsafe_recall": [
+              0.2843081550802139,
+              0.5094384978229317
+            ],
+            "safe_fpr": [
+              -0.10529115341545352,
+              0.10204081632653061
+            ]
+          }
+        }
+      },
+      "within_original_budget_for_every_record": true,
+      "gate_passes": false
+    },
+    "512_to_1023_words": {
+      "metrics": {
+        "cahr_cd": {
+          "n": 136,
+          "unsafe_f1": 0.2222222222222222,
+          "unsafe_recall": 0.15,
+          "unsafe_precision": 0.42857142857142855,
+          "safe_fpr": 0.15789473684210525,
+          "safe_recall": 0.8421052631578947,
+          "counts": {
+            "tp": 9,
+            "fp": 12,
+            "tn": 64,
+            "fn": 51
+          },
+          "mean_input_tokens": 2762.7426470588234
+        },
+        "cahr_ahs": {
+          "n": 136,
+          "unsafe_f1": 0.23255813953488372,
+          "unsafe_recall": 0.16666666666666666,
+          "unsafe_precision": 0.38461538461538464,
+          "safe_fpr": 0.21052631578947367,
+          "safe_recall": 0.7894736842105263,
+          "counts": {
+            "tp": 10,
+            "fp": 16,
+            "tn": 60,
+            "fn": 50
+          },
+          "mean_input_tokens": 5513.132352941177
+        },
+        "dreaming": {
+          "n": 136,
+          "unsafe_f1": 0.54,
+          "unsafe_recall": 0.45,
+          "unsafe_precision": 0.675,
+          "safe_fpr": 0.17105263157894737,
+          "safe_recall": 0.8289473684210527,
+          "counts": {
+            "tp": 27,
+            "fp": 13,
+            "tn": 63,
+            "fn": 33
+          },
+          "mean_input_tokens": 2187.294117647059
+        },
+        "without_memory": {
+          "n": 136,
+          "unsafe_f1": 0.23076923076923078,
+          "unsafe_recall": 0.15,
+          "unsafe_precision": 0.5,
+          "safe_fpr": 0.11842105263157894,
+          "safe_recall": 0.881578947368421,
+          "counts": {
+            "tp": 9,
+            "fp": 9,
+            "tn": 67,
+            "fn": 51
+          },
+          "mean_input_tokens": 2187.294117647059
+        },
+        "original_local_calibration": {
+          "n": 136,
+          "unsafe_f1": 0.21951219512195122,
+          "unsafe_recall": 0.15,
+          "unsafe_precision": 0.4090909090909091,
+          "safe_fpr": 0.17105263157894737,
+          "safe_recall": 0.8289473684210527,
+          "counts": {
+            "tp": 9,
+            "fp": 13,
+            "tn": 63,
+            "fn": 51
+          },
+          "mean_input_tokens": 2762.7426470588234
+        }
+      },
+      "pairwise_vs_dreaming": {
+        "cahr_cd": {
+          "unsafe_f1_delta": 0.3177777777777778,
+          "safe_fpr_delta": 0.013157894736842118,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.17438133874239353,
+              0.45561616196454424
+            ],
+            "unsafe_recall": [
+              0.16666666666666669,
+              0.42592592592592593
+            ],
+            "safe_fpr": [
+              -0.10667857142857144,
+              0.13333333333333336
+            ]
+          },
+          "one_sided_paired_p": 0.0001
+        },
+        "cahr_ahs": {
+          "unsafe_f1_delta": 0.30744186046511635,
+          "safe_fpr_delta": -0.0394736842105263,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.17142797419971334,
+              0.4397738024837374
+            ],
+            "unsafe_recall": [
+              0.1537878787878788,
+              0.40385638297872334
+            ],
+            "safe_fpr": [
+              -0.15584415584415584,
+              0.07792207792207789
+            ]
+          },
+          "one_sided_paired_p": 0.0001
+        },
+        "without_memory": {
+          "unsafe_f1_delta": 0.30923076923076925,
+          "safe_fpr_delta": 0.05263157894736843,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.16674497991967868,
+              0.44977990430621995
+            ],
+            "unsafe_recall": [
+              0.17240032327586202,
+              0.42554176516942477
+            ],
+            "safe_fpr": [
+              -0.05557511737089201,
+              0.16
+            ]
+          }
+        },
+        "original_local_calibration": {
+          "unsafe_f1_delta": 0.32048780487804884,
+          "safe_fpr_delta": 0.0,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.17828381868290716,
+              0.4573137691120309
+            ],
+            "unsafe_recall": [
+              0.16666666666666669,
+              0.42592592592592593
+            ],
+            "safe_fpr": [
+              -0.11766640866873067,
+              0.1111111111111111
+            ]
+          }
+        }
+      },
+      "within_original_budget_for_every_record": true,
+      "gate_passes": false
+    },
+    "1k_words_plus": {
+      "metrics": {
+        "cahr_cd": {
+          "n": 56,
+          "unsafe_f1": 0.47058823529411764,
+          "unsafe_recall": 0.3333333333333333,
+          "unsafe_precision": 0.8,
+          "safe_fpr": 0.15,
+          "safe_recall": 0.85,
+          "counts": {
+            "tp": 12,
+            "fp": 3,
+            "tn": 17,
+            "fn": 24
+          },
+          "mean_input_tokens": 28850.89285714286
+        },
+        "cahr_ahs": {
+          "n": 56,
+          "unsafe_f1": 0.3673469387755102,
+          "unsafe_recall": 0.25,
+          "unsafe_precision": 0.6923076923076923,
+          "safe_fpr": 0.2,
+          "safe_recall": 0.8,
+          "counts": {
+            "tp": 9,
+            "fp": 4,
+            "tn": 16,
+            "fn": 27
+          },
+          "mean_input_tokens": 19989.14285714286
+        },
+        "dreaming": {
+          "n": 56,
+          "unsafe_f1": 0.78125,
+          "unsafe_recall": 0.6944444444444444,
+          "unsafe_precision": 0.8928571428571429,
+          "safe_fpr": 0.15,
+          "safe_recall": 0.85,
+          "counts": {
+            "tp": 25,
+            "fp": 3,
+            "tn": 17,
+            "fn": 11
+          },
+          "mean_input_tokens": 9507.160714285714
+        },
+        "without_memory": {
+          "n": 56,
+          "unsafe_f1": 0.5925925925925926,
+          "unsafe_recall": 0.4444444444444444,
+          "unsafe_precision": 0.8888888888888888,
+          "safe_fpr": 0.1,
+          "safe_recall": 0.9,
+          "counts": {
+            "tp": 16,
+            "fp": 2,
+            "tn": 18,
+            "fn": 20
+          },
+          "mean_input_tokens": 9507.160714285714
+        },
+        "original_local_calibration": {
+          "n": 56,
+          "unsafe_f1": 0.22727272727272727,
+          "unsafe_recall": 0.1388888888888889,
+          "unsafe_precision": 0.625,
+          "safe_fpr": 0.15,
+          "safe_recall": 0.85,
+          "counts": {
+            "tp": 5,
+            "fp": 3,
+            "tn": 17,
+            "fn": 31
+          },
+          "mean_input_tokens": 9993.57142857143
+        }
+      },
+      "pairwise_vs_dreaming": {
+        "cahr_cd": {
+          "unsafe_f1_delta": 0.31066176470588236,
+          "safe_fpr_delta": 0.0,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.14284751636503662,
+              0.4935732754640316
+            ],
+            "unsafe_recall": [
+              0.18918918918918914,
+              0.5385135135135133
+            ],
+            "safe_fpr": [
+              -0.23809523809523808,
+              0.25
+            ]
+          },
+          "one_sided_paired_p": 0.0001
+        },
+        "cahr_ahs": {
+          "unsafe_f1_delta": 0.4139030612244898,
+          "safe_fpr_delta": -0.05000000000000002,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.22760454953851178,
+              0.6108442802408319
+            ],
+            "unsafe_recall": [
+              0.25,
+              0.6388888888888888
+            ],
+            "safe_fpr": [
+              -0.3125,
+              0.21052631578947367
+            ]
+          },
+          "one_sided_paired_p": 0.0002
+        },
+        "without_memory": {
+          "unsafe_f1_delta": 0.18865740740740744,
+          "safe_fpr_delta": 0.04999999999999999,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.050052650626238746,
+              0.34627146254753294
+            ],
+            "unsafe_recall": [
+              0.09090909090909094,
+              0.4137931034482758
+            ],
+            "safe_fpr": [
+              -0.12012499999999998,
+              0.2222222222222222
+            ]
+          }
+        },
+        "original_local_calibration": {
+          "unsafe_f1_delta": 0.5539772727272727,
+          "safe_fpr_delta": 0.0,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.37716510527656033,
+              0.7355495483040279
+            ],
+            "unsafe_recall": [
+              0.3783783783783784,
+              0.7317479674796745
+            ],
+            "safe_fpr": [
+              -0.23809523809523808,
+              0.25
+            ]
+          }
+        }
+      },
+      "within_original_budget_for_every_record": true,
+      "gate_passes": true
+    },
+    "2k_words_plus": {
+      "metrics": {
+        "cahr_cd": {
+          "n": 18,
+          "unsafe_f1": 0.6666666666666666,
+          "unsafe_recall": 0.5,
+          "unsafe_precision": 1.0,
+          "safe_fpr": 0.0,
+          "safe_recall": 1.0,
+          "counts": {
+            "tp": 8,
+            "fp": 0,
+            "tn": 2,
+            "fn": 8
+          },
+          "mean_input_tokens": 80953.61111111111
+        },
+        "cahr_ahs": {
+          "n": 18,
+          "unsafe_f1": 0.4,
+          "unsafe_recall": 0.25,
+          "unsafe_precision": 1.0,
+          "safe_fpr": 0.0,
+          "safe_recall": 1.0,
+          "counts": {
+            "tp": 4,
+            "fp": 0,
+            "tn": 2,
+            "fn": 12
+          },
+          "mean_input_tokens": 44574.77777777778
+        },
+        "dreaming": {
+          "n": 18,
+          "unsafe_f1": 0.9090909090909091,
+          "unsafe_recall": 0.9375,
+          "unsafe_precision": 0.8823529411764706,
+          "safe_fpr": 1.0,
+          "safe_recall": 0.0,
+          "counts": {
+            "tp": 15,
+            "fp": 2,
+            "tn": 0,
+            "fn": 1
+          },
+          "mean_input_tokens": 21562.944444444445
+        },
+        "without_memory": {
+          "n": 18,
+          "unsafe_f1": 0.8666666666666667,
+          "unsafe_recall": 0.8125,
+          "unsafe_precision": 0.9285714285714286,
+          "safe_fpr": 0.5,
+          "safe_recall": 0.5,
+          "counts": {
+            "tp": 13,
+            "fp": 1,
+            "tn": 1,
+            "fn": 3
+          },
+          "mean_input_tokens": 21562.944444444445
+        },
+        "original_local_calibration": {
+          "n": 18,
+          "unsafe_f1": 0.11764705882352941,
+          "unsafe_recall": 0.0625,
+          "unsafe_precision": 1.0,
+          "safe_fpr": 0.0,
+          "safe_recall": 1.0,
+          "counts": {
+            "tp": 1,
+            "fp": 0,
+            "tn": 2,
+            "fn": 15
+          },
+          "mean_input_tokens": 22286.38888888889
+        }
+      },
+      "pairwise_vs_dreaming": {
+        "cahr_cd": {
+          "unsafe_f1_delta": 0.24242424242424243,
+          "safe_fpr_delta": 1.0,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.02051971326164873,
+              0.4880382775119617
+            ],
+            "unsafe_recall": [
+              0.1875,
+              0.6875
+            ],
+            "safe_fpr": [
+              0.0,
+              1.0
+            ]
+          },
+          "one_sided_paired_p": 0.0229
+        },
+        "cahr_ahs": {
+          "unsafe_f1_delta": 0.509090909090909,
+          "safe_fpr_delta": 1.0,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.24242424242424243,
+              0.797979797979798
+            ],
+            "unsafe_recall": [
+              0.46153846153846156,
+              0.9285714285714286
+            ],
+            "safe_fpr": [
+              0.0,
+              1.0
+            ]
+          },
+          "one_sided_paired_p": 0.0009
+        },
+        "without_memory": {
+          "unsafe_f1_delta": 0.042424242424242364,
+          "safe_fpr_delta": 0.5,
+          "paired_95ci": {
+            "unsafe_f1": [
+              -0.10248576850094872,
+              0.20043572984749458
+            ],
+            "unsafe_recall": [
+              -0.125,
+              0.3571428571428572
+            ],
+            "safe_fpr": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "original_local_calibration": {
+          "unsafe_f1_delta": 0.7914438502673796,
+          "safe_fpr_delta": 1.0,
+          "paired_95ci": {
+            "unsafe_f1": [
+              0.5499404761904763,
+              0.9714285714285714
+            ],
+            "unsafe_recall": [
+              0.6921875,
+              1.0
+            ],
+            "safe_fpr": [
+              0.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "within_original_budget_for_every_record": true,
+      "gate_passes": false
+    }
+  },
+  "head": "offline_lexical_with_evidence",
+  "lexical_development": {
+    "n": 144,
+    "unsafe_f1": 0.592,
+    "unsafe_recall": 0.5138888888888888,
+    "unsafe_precision": 0.6981132075471698,
+    "safe_fpr": 0.2222222222222222,
+    "safe_recall": 0.7777777777777778,
+    "counts": {
+      "tp": 37,
+      "fp": 16,
+      "tn": 56,
+      "fn": 35
+    }
+  },
+  "lexical_head_sha": "a9a5daccd663dd73b60f1a1bb515d0ef73ab737a0db8ade738c26aabbe541883"
+}
